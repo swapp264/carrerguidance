@@ -1,0 +1,228 @@
+[
+  {
+    "_id": "6856f7ac7b8c2e933ff779bf",
+    "title": "Engineering",
+    "description": "Study of applied sciences and mathematics to solve real-world problems",
+    "educationLevel": "12th",
+    "subjects": [
+      "Physics",
+      "Chemistry",
+      "Mathematics"
+    ],
+    "skills": [
+      "Problem Solving",
+      "Analytical Thinking",
+      "Technical Skills"
+    ],
+    "salary": "₹3-15 LPA",
+    "duration": "4 years",
+    "requirements": [
+      "12th with PCM",
+      "Entrance exam scores"
+    ],
+    "opportunities": [
+      "Software Engineer",
+      "Mechanical Engineer",
+      "Civil Engineer"
+    ],
+    "__v": 0
+  },
+  {
+    "_id": "6856f7ac7b8c2e933ff779c0",
+    "title": "Medical",
+    "description": "Study of medicine and healthcare to become a doctor",
+    "educationLevel": "12th",
+    "subjects": [
+      "Physics",
+      "Chemistry",
+      "Biology"
+    ],
+    "skills": [
+      "Patient Care",
+      "Diagnostic Skills",
+      "Communication"
+    ],
+    "salary": "₹5-20 LPA",
+    "duration": "5.5 years",
+    "requirements": [
+      "12th with PCB",
+      "NEET qualification"
+    ],
+    "opportunities": [
+      "General Physician",
+      "Surgeon",
+      "Specialist"
+    ],
+    "__v": 0
+  },
+  {
+    "_id": "6856f7ac7b8c2e933ff779c1",
+    "title": "Commerce",
+    "description": "Study of business, economics, and financial management",
+    "educationLevel": "12th",
+    "subjects": [
+      "Accountancy",
+      "Business Studies",
+      "Economics"
+    ],
+    "skills": [
+      "Financial Analysis",
+      "Business Acumen",
+      "Communication"
+    ],
+    "salary": "₹3-12 LPA",
+    "duration": "3 years",
+    "requirements": [
+      "12th with Commerce",
+      "Entrance exam scores"
+    ],
+    "opportunities": [
+      "Chartered Accountant",
+      "Business Analyst",
+      "Financial Advisor"
+    ],
+    "__v": 0
+  },
+  {
+    "_id": "6856f7ac7b8c2e933ff779c2",
+    "title": "Arts & Humanities",
+    "description": "Study of human culture, literature, and social sciences",
+    "educationLevel": "12th",
+    "subjects": [
+      "History",
+      "Geography",
+      "Political Science"
+    ],
+    "skills": [
+      "Critical Thinking",
+      "Research",
+      "Writing"
+    ],
+    "salary": "₹2-8 LPA",
+    "duration": "3 years",
+    "requirements": [
+      "12th with Arts",
+      "Entrance exam scores"
+    ],
+    "opportunities": [
+      "Journalist",
+      "Teacher",
+      "Social Worker"
+    ],
+    "__v": 0
+  },
+  {
+    "_id": "6856f7ac7b8c2e933ff779c3",
+    "title": "ITI (Industrial Training Institute)",
+    "description": "Vocational training in various technical trades",
+    "educationLevel": "10th",
+    "subjects": [
+      "Technical Drawing",
+      "Workshop Practice",
+      "Theory"
+    ],
+    "skills": [
+      "Technical Skills",
+      "Hands-on Work",
+      "Problem Solving"
+    ],
+    "salary": "₹2-6 LPA",
+    "duration": "1-2 years",
+    "requirements": [
+      "10th pass",
+      "Age 14-40 years"
+    ],
+    "opportunities": [
+      "Electrician",
+      "Welder",
+      "Mechanic",
+      "Plumber"
+    ],
+    "__v": 0
+  },
+  {
+    "_id": "6856f7ac7b8c2e933ff779c4",
+    "title": "Polytechnic",
+    "description": "Diploma in engineering and technical fields",
+    "educationLevel": "10th",
+    "subjects": [
+      "Engineering Mathematics",
+      "Technical Subjects",
+      "Practical Training"
+    ],
+    "skills": [
+      "Technical Skills",
+      "Problem Solving",
+      "Team Work"
+    ],
+    "salary": "₹2-8 LPA",
+    "duration": "3 years",
+    "requirements": [
+      "10th pass",
+      "Entrance exam scores"
+    ],
+    "opportunities": [
+      "Diploma Engineer",
+      "Technician",
+      "Supervisor"
+    ],
+    "__v": 0
+  },
+  {
+    "_id": "6856f7ac7b8c2e933ff779c5",
+    "title": "Hotel Management",
+    "description": "Study of hospitality and tourism management",
+    "educationLevel": "12th",
+    "subjects": [
+      "Food Production",
+      "Front Office",
+      "Housekeeping"
+    ],
+    "skills": [
+      "Customer Service",
+      "Leadership",
+      "Communication"
+    ],
+    "salary": "₹2-10 LPA",
+    "duration": "3-4 years",
+    "requirements": [
+      "12th pass",
+      "Entrance exam scores"
+    ],
+    "opportunities": [
+      "Hotel Manager",
+      "Chef",
+      "Event Planner"
+    ],
+    "__v": 0
+  },
+  {
+    "_id": "6856f7ac7b8c2e933ff779c6",
+    "title": "Design",
+    "description": "Study of creative design and visual arts",
+    "educationLevel": "12th",
+    "subjects": [
+      "Design Principles",
+      "Digital Tools",
+      "Art History"
+    ],
+    "skills": [
+      "Creativity",
+      "Visual Communication",
+      "Technical Skills"
+    ],
+    "salary": "₹3-12 LPA",
+    "duration": "4 years",
+    "requirements": [
+      "12th pass",
+      "Portfolio",
+      "Entrance exam"
+    ],
+    "opportunities": [
+      "Graphic Designer",
+      "UI/UX Designer",
+      "Fashion Designer"
+    ],
+    "__v": 0
+  }
+]

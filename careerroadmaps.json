@@ -1,0 +1,799 @@
+[
+  {
+    "_id": "68571906f2c6c6db456f8976",
+    "careerTitle": "Medical",
+    "currentPosition": "10th",
+    "targetPosition": "Doctor",
+    "totalSteps": 8,
+    "estimatedDuration": "7-8 years",
+    "roadmap": [
+      {
+        "stepNumber": 1,
+        "title": "Complete 10th Standard",
+        "description": "Focus on building a strong foundation in Science, especially Biology, Chemistry, and Physics",
+        "duration": "1 year",
+        "requirements": [
+          "Minimum 50% marks",
+          "Strong interest in Science"
+        ],
+        "tasks": [
+          "Study Biology, Chemistry, Physics thoroughly",
+          "Develop good study habits",
+          "Participate in Science competitions"
+        ],
+        "exams": [
+          "10th Board Exams"
+        ],
+        "tips": [
+          "Focus on understanding concepts rather than memorizing",
+          "Practice diagrams and experiments",
+          "Stay updated with current affairs"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f8977"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Choose Science Stream (PCB)",
+        "description": "Opt for Science stream with Physics, Chemistry, and Biology in 11th and 12th standard",
+        "duration": "2 years",
+        "requirements": [
+          "10th pass with good marks",
+          "Interest in medical field"
+        ],
+        "tasks": [
+          "Enroll in Science stream",
+          "Study PCB subjects intensively",
+          "Prepare for NEET simultaneously"
+        ],
+        "exams": [
+          "12th Board Exams",
+          "NEET"
+        ],
+        "tips": [
+          "Start NEET preparation early",
+          "Join coaching classes if needed",
+          "Practice previous year questions"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f8978"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Appear for NEET",
+        "description": "Take the National Eligibility cum Entrance Test (NEET) for medical admissions",
+        "duration": "1 day exam",
+        "requirements": [
+          "12th with PCB",
+          "Age 17-25 years",
+          "Indian nationality"
+        ],
+        "tasks": [
+          "Register for NEET",
+          "Complete application process",
+          "Take the exam"
+        ],
+        "exams": [
+          "NEET"
+        ],
+        "tips": [
+          "Practice time management",
+          "Focus on accuracy",
+          "Stay calm during exam"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f8979"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Get MBBS Admission",
+        "description": "Secure admission in a recognized medical college through NEET counseling",
+        "duration": "1-2 months",
+        "requirements": [
+          "Good NEET score",
+          "Document verification",
+          "Medical fitness"
+        ],
+        "tasks": [
+          "Participate in counseling",
+          "Choose preferred college",
+          "Complete admission formalities"
+        ],
+        "exams": [
+          "Medical fitness test"
+        ],
+        "tips": [
+          "Research colleges thoroughly",
+          "Consider location and fees",
+          "Keep all documents ready"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f897a"
+      },
+      {
+        "stepNumber": 5,
+        "title": "Complete MBBS",
+        "description": "Undertake 5.5 years of medical education including 1 year of internship",
+        "duration": "5.5 years",
+        "requirements": [
+          "Regular attendance",
+          "Pass all subjects",
+          "Complete internship"
+        ],
+        "tasks": [
+          "Study medical subjects",
+          "Attend clinical rotations",
+          "Complete internship"
+        ],
+        "exams": [
+          "MBBS semester exams",
+          "Final MBBS exam"
+        ],
+        "tips": [
+          "Focus on practical skills",
+          "Build good relationships with seniors",
+          "Stay updated with medical advances"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f897b"
+      },
+      {
+        "stepNumber": 6,
+        "title": "Register with Medical Council",
+        "description": "Register with the Medical Council of India (MCI) to practice medicine",
+        "duration": "1-2 months",
+        "requirements": [
+          "MBBS degree",
+          "Internship completion certificate"
+        ],
+        "tasks": [
+          "Apply for registration",
+          "Submit required documents",
+          "Pay registration fees"
+        ],
+        "exams": [
+          "None"
+        ],
+        "tips": [
+          "Keep all certificates safe",
+          "Apply early",
+          "Follow up on application status"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f897c"
+      },
+      {
+        "stepNumber": 7,
+        "title": "Choose Specialization (Optional)",
+        "description": "Decide whether to pursue postgraduate specialization or start practice",
+        "duration": "3-5 years (if pursuing PG)",
+        "requirements": [
+          "MBBS degree",
+          "Good academic record",
+          "NEET PG score"
+        ],
+        "tasks": [
+          "Appear for NEET PG",
+          "Choose specialization",
+          "Complete PG course"
+        ],
+        "exams": [
+          "NEET PG",
+          "PG entrance exams"
+        ],
+        "tips": [
+          "Research different specializations",
+          "Consider future prospects",
+          "Choose based on interest"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f897d"
+      },
+      {
+        "stepNumber": 8,
+        "title": "Start Medical Practice",
+        "description": "Begin your career as a medical professional in hospitals, clinics, or private practice",
+        "duration": "Lifetime career",
+        "requirements": [
+          "Medical registration",
+          "Specialization (if pursued)"
+        ],
+        "tasks": [
+          "Join hospital/clinic",
+          "Build patient base",
+          "Continue learning"
+        ],
+        "exams": [
+          "None"
+        ],
+        "tips": [
+          "Focus on patient care",
+          "Build good reputation",
+          "Stay updated with medical advances"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f897e"
+      }
+    ],
+    "prerequisites": [
+      "Strong foundation in Science",
+      "Good academic record",
+      "Physical and mental fitness"
+    ],
+    "successRate": "85%",
+    "difficulty": "Hard",
+    "investment": "High",
+    "alternatives": [
+      "Nursing",
+      "Physiotherapy",
+      "Pharmacy",
+      "Medical Lab Technology"
+    ],
+    "__v": 0,
+    "steps": []
+  },
+  {
+    "_id": "68571906f2c6c6db456f897f",
+    "careerTitle": "Engineering",
+    "currentPosition": "10th",
+    "targetPosition": "Software Engineer",
+    "totalSteps": 7,
+    "estimatedDuration": "6-7 years",
+    "roadmap": [
+      {
+        "stepNumber": 1,
+        "title": "Complete 10th Standard",
+        "description": "Build strong foundation in Mathematics, Science, and Computer basics",
+        "duration": "1 year",
+        "requirements": [
+          "Minimum 50% marks",
+          "Interest in technology"
+        ],
+        "tasks": [
+          "Study Mathematics thoroughly",
+          "Learn basic computer skills",
+          "Develop logical thinking"
+        ],
+        "exams": [
+          "10th Board Exams"
+        ],
+        "tips": [
+          "Practice problem-solving",
+          "Learn programming basics",
+          "Stay curious about technology"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f8980"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Choose Science Stream (PCM)",
+        "description": "Opt for Science stream with Physics, Chemistry, and Mathematics",
+        "duration": "2 years",
+        "requirements": [
+          "10th pass with good marks",
+          "Interest in engineering"
+        ],
+        "tasks": [
+          "Enroll in Science stream",
+          "Study PCM subjects",
+          "Prepare for engineering entrance"
+        ],
+        "exams": [
+          "12th Board Exams",
+          "JEE Main",
+          "State entrance exams"
+        ],
+        "tips": [
+          "Start JEE preparation early",
+          "Practice mathematics daily",
+          "Join coaching if needed"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f8981"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Appear for Engineering Entrance",
+        "description": "Take JEE Main or state-level engineering entrance exams",
+        "duration": "1 day exam",
+        "requirements": [
+          "12th with PCM",
+          "Good preparation"
+        ],
+        "tasks": [
+          "Register for entrance exam",
+          "Take the exam",
+          "Check results"
+        ],
+        "exams": [
+          "JEE Main",
+          "State entrance exams"
+        ],
+        "tips": [
+          "Practice previous year papers",
+          "Focus on accuracy",
+          "Manage time well"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f8982"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Get B.Tech Admission",
+        "description": "Secure admission in Computer Science or related engineering branch",
+        "duration": "1-2 months",
+        "requirements": [
+          "Good entrance exam score",
+          "Document verification"
+        ],
+        "tasks": [
+          "Participate in counseling",
+          "Choose college and branch",
+          "Complete admission"
+        ],
+        "exams": [
+          "None"
+        ],
+        "tips": [
+          "Research colleges and branches",
+          "Consider placement records",
+          "Check infrastructure"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f8983"
+      },
+      {
+        "stepNumber": 5,
+        "title": "Complete B.Tech in Computer Science",
+        "description": "Undertake 4 years of engineering education with focus on programming",
+        "duration": "4 years",
+        "requirements": [
+          "Regular attendance",
+          "Pass all subjects",
+          "Complete projects"
+        ],
+        "tasks": [
+          "Learn programming languages",
+          "Complete projects",
+          "Attend workshops"
+        ],
+        "exams": [
+          "B.Tech semester exams",
+          "Final year project"
+        ],
+        "tips": [
+          "Practice coding daily",
+          "Build portfolio",
+          "Participate in hackathons"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f8984"
+      },
+      {
+        "stepNumber": 6,
+        "title": "Gain Experience (Optional)",
+        "description": "Work as intern or fresher to gain practical experience",
+        "duration": "6 months - 1 year",
+        "requirements": [
+          "B.Tech degree",
+          "Programming skills"
+        ],
+        "tasks": [
+          "Apply for internships",
+          "Work on real projects",
+          "Learn industry tools"
+        ],
+        "exams": [
+          "None"
+        ],
+        "tips": [
+          "Build strong resume",
+          "Network with professionals",
+          "Learn new technologies"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f8985"
+      },
+      {
+        "stepNumber": 7,
+        "title": "Start Career as Software Engineer",
+        "description": "Begin your career in software development companies",
+        "duration": "Lifetime career",
+        "requirements": [
+          "B.Tech degree",
+          "Programming skills",
+          "Problem-solving ability"
+        ],
+        "tasks": [
+          "Apply for jobs",
+          "Join software company",
+          "Contribute to projects"
+        ],
+        "exams": [
+          "Technical interviews"
+        ],
+        "tips": [
+          "Keep learning new technologies",
+          "Build good relationships",
+          "Focus on quality code"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f8986"
+      }
+    ],
+    "prerequisites": [
+      "Strong foundation in Mathematics",
+      "Logical thinking",
+      "Interest in technology"
+    ],
+    "successRate": "90%",
+    "difficulty": "Medium",
+    "investment": "Medium",
+    "alternatives": [
+      "Data Scientist",
+      "AI Engineer",
+      "DevOps Engineer",
+      "Product Manager"
+    ],
+    "__v": 0,
+    "steps": []
+  },
+  {
+    "_id": "68571906f2c6c6db456f8987",
+    "careerTitle": "Law",
+    "currentPosition": "10th",
+    "targetPosition": "Lawyer",
+    "totalSteps": 6,
+    "estimatedDuration": "5-6 years",
+    "roadmap": [
+      {
+        "stepNumber": 1,
+        "title": "Complete 10th Standard",
+        "description": "Build strong foundation in English, Social Studies, and general knowledge",
+        "duration": "1 year",
+        "requirements": [
+          "Minimum 50% marks",
+          "Good English skills"
+        ],
+        "tasks": [
+          "Study English thoroughly",
+          "Read newspapers",
+          "Develop communication skills"
+        ],
+        "exams": [
+          "10th Board Exams"
+        ],
+        "tips": [
+          "Improve English speaking",
+          "Stay updated with current affairs",
+          "Practice debating"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f8988"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Choose Any Stream in 12th",
+        "description": "Complete 12th standard in any stream (Arts/Commerce/Science)",
+        "duration": "2 years",
+        "requirements": [
+          "10th pass",
+          "Interest in law"
+        ],
+        "tasks": [
+          "Complete 12th standard",
+          "Develop analytical skills",
+          "Prepare for CLAT"
+        ],
+        "exams": [
+          "12th Board Exams",
+          "CLAT"
+        ],
+        "tips": [
+          "Start CLAT preparation early",
+          "Read legal articles",
+          "Practice logical reasoning"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f8989"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Appear for CLAT",
+        "description": "Take the Common Law Admission Test for law school admissions",
+        "duration": "1 day exam",
+        "requirements": [
+          "12th pass",
+          "Age 17-20 years",
+          "Good preparation"
+        ],
+        "tasks": [
+          "Register for CLAT",
+          "Take the exam",
+          "Check results"
+        ],
+        "exams": [
+          "CLAT"
+        ],
+        "tips": [
+          "Practice previous year papers",
+          "Focus on English and reasoning",
+          "Manage time well"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f898a"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Get LLB Admission",
+        "description": "Secure admission in a recognized law school",
+        "duration": "1-2 months",
+        "requirements": [
+          "Good CLAT score",
+          "Document verification"
+        ],
+        "tasks": [
+          "Participate in counseling",
+          "Choose law school",
+          "Complete admission"
+        ],
+        "exams": [
+          "None"
+        ],
+        "tips": [
+          "Research law schools",
+          "Consider reputation and placement",
+          "Check infrastructure"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f898b"
+      },
+      {
+        "stepNumber": 5,
+        "title": "Complete LLB",
+        "description": "Undertake 5 years of legal education (3 years for graduates)",
+        "duration": "3-5 years",
+        "requirements": [
+          "Regular attendance",
+          "Pass all subjects",
+          "Complete internships"
+        ],
+        "tasks": [
+          "Study law subjects",
+          "Complete internships",
+          "Participate in moot courts"
+        ],
+        "exams": [
+          "LLB semester exams",
+          "Final year exams"
+        ],
+        "tips": [
+          "Focus on practical learning",
+          "Build network",
+          "Stay updated with laws"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f898c"
+      },
+      {
+        "stepNumber": 6,
+        "title": "Start Legal Practice",
+        "description": "Begin your career as a lawyer in courts or law firms",
+        "duration": "Lifetime career",
+        "requirements": [
+          "LLB degree",
+          "Bar Council registration"
+        ],
+        "tasks": [
+          "Register with Bar Council",
+          "Join law firm or start practice",
+          "Build client base"
+        ],
+        "exams": [
+          "Bar Council registration"
+        ],
+        "tips": [
+          "Build good reputation",
+          "Focus on client service",
+          "Continue learning"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f898d"
+      }
+    ],
+    "prerequisites": [
+      "Good communication skills",
+      "Analytical thinking",
+      "Interest in justice"
+    ],
+    "successRate": "80%",
+    "difficulty": "Medium",
+    "investment": "Medium",
+    "alternatives": [
+      "Legal Advisor",
+      "Corporate Lawyer",
+      "Human Rights Lawyer",
+      "Judge"
+    ],
+    "__v": 0,
+    "steps": []
+  },
+  {
+    "_id": "68571906f2c6c6db456f898e",
+    "careerTitle": "Commerce",
+    "currentPosition": "10th",
+    "targetPosition": "Chartered Accountant",
+    "totalSteps": 6,
+    "estimatedDuration": "4-5 years",
+    "roadmap": [
+      {
+        "stepNumber": 1,
+        "title": "Complete 10th Standard",
+        "description": "Build strong foundation in Mathematics and basic accounting concepts",
+        "duration": "1 year",
+        "requirements": [
+          "Minimum 50% marks",
+          "Good mathematical skills"
+        ],
+        "tasks": [
+          "Study Mathematics thoroughly",
+          "Learn basic accounting",
+          "Develop analytical skills"
+        ],
+        "exams": [
+          "10th Board Exams"
+        ],
+        "tips": [
+          "Practice mathematics daily",
+          "Understand basic accounting",
+          "Develop logical thinking"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f898f"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Choose Commerce Stream",
+        "description": "Opt for Commerce stream with Accountancy, Business Studies, and Economics",
+        "duration": "2 years",
+        "requirements": [
+          "10th pass",
+          "Interest in commerce"
+        ],
+        "tasks": [
+          "Enroll in Commerce stream",
+          "Study commerce subjects",
+          "Prepare for CA foundation"
+        ],
+        "exams": [
+          "12th Board Exams",
+          "CA Foundation"
+        ],
+        "tips": [
+          "Start CA preparation early",
+          "Focus on accountancy",
+          "Practice calculations"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f8990"
+      },
+      {
+        "stepNumber": 3,
+        "title": "Appear for CA Foundation",
+        "description": "Take the CA Foundation exam to start CA journey",
+        "duration": "1 day exam",
+        "requirements": [
+          "12th pass",
+          "Registration with ICAI"
+        ],
+        "tasks": [
+          "Register with ICAI",
+          "Take CA Foundation exam",
+          "Clear the exam"
+        ],
+        "exams": [
+          "CA Foundation"
+        ],
+        "tips": [
+          "Study systematically",
+          "Practice previous papers",
+          "Focus on accuracy"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f8991"
+      },
+      {
+        "stepNumber": 4,
+        "title": "Complete CA Intermediate",
+        "description": "Clear CA Intermediate exam and complete articleship",
+        "duration": "2-3 years",
+        "requirements": [
+          "CA Foundation cleared",
+          "Articleship training"
+        ],
+        "tasks": [
+          "Study for CA Intermediate",
+          "Complete articleship",
+          "Clear intermediate exam"
+        ],
+        "exams": [
+          "CA Intermediate"
+        ],
+        "tips": [
+          "Balance studies and articleship",
+          "Learn practical skills",
+          "Build network"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f8992"
+      },
+      {
+        "stepNumber": 5,
+        "title": "Complete CA Final",
+        "description": "Clear CA Final exam to become a Chartered Accountant",
+        "duration": "1-2 years",
+        "requirements": [
+          "CA Intermediate cleared",
+          "Articleship completed"
+        ],
+        "tasks": [
+          "Study for CA Final",
+          "Take the exam",
+          "Clear all papers"
+        ],
+        "exams": [
+          "CA Final"
+        ],
+        "tips": [
+          "Study intensively",
+          "Practice case studies",
+          "Stay updated with laws"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f8993"
+      },
+      {
+        "stepNumber": 6,
+        "title": "Start CA Practice",
+        "description": "Begin your career as a Chartered Accountant",
+        "duration": "Lifetime career",
+        "requirements": [
+          "CA Final cleared",
+          "ICAI membership"
+        ],
+        "tasks": [
+          "Get ICAI membership",
+          "Start practice or join firm",
+          "Build client base"
+        ],
+        "exams": [
+          "None"
+        ],
+        "tips": [
+          "Build reputation",
+          "Focus on quality service",
+          "Continue learning"
+        ],
+        "isCompleted": false,
+        "_id": "68571906f2c6c6db456f8994"
+      }
+    ],
+    "prerequisites": [
+      "Strong foundation in Mathematics",
+      "Analytical skills",
+      "Interest in finance"
+    ],
+    "successRate": "75%",
+    "difficulty": "Hard",
+    "investment": "Medium",
+    "alternatives": [
+      "Company Secretary",
+      "Cost Accountant",
+      "Financial Analyst",
+      "Tax Consultant"
+    ],
+    "__v": 0,
+    "steps": []
+  }
+]

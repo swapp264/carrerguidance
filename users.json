@@ -1,0 +1,68 @@
+[
+  {
+    "role": "student",
+    "_id": "6856f9cd7b8c2e933ff779cd",
+    "username": "testuser",
+    "email": "test@example.com",
+    "password": "$2a$10$7cK7XXeXlbkaS6QEC6p8Ne81M6OPIisHuYCrS40FJCdq/JE01agOm",
+    "grade": "12th",
+    "interests": [
+      "technology",
+      "problem solving"
+    ],
+    "createdAt": "2025-06-21T18:28:29.168Z",
+    "__v": 0
+  },
+  {
+    "role": "student",
+    "_id": "6856fa227b8c2e933ff779d0",
+    "username": "swapnil",
+    "email": "swapnil@example.com",
+    "password": "$2a$10$dCeVjBemnCWlfE.IiDQ6gOtLc9txV/f/IO6t1nNNB5Fkz/.zMzJvW",
+    "grade": "12th",
+    "interests": [
+      "technology",
+      "problem solving"
+    ],
+    "createdAt": "2025-06-21T18:29:54.616Z",
+    "__v": 0
+  },
+  {
+    "_id": "685703d67b8c2e933ff779d4",
+    "username": "swapnillr",
+    "email": "swapnil@svjc.com",
+    "password": "$2a$10$czeOE2z8MEcZ/3Owhi55YO.IE5SR4OqhrJVk4vjPNzYiba7muDEnK",
+    "grade": "10th",
+    "interests": [
+      "technology",
+      ""
+    ],
+    "createdAt": "2025-06-21T19:11:18.757Z",
+    "__v": 0,
+    "role": "mentor"
+  },
+  {
+    "role": "student",
+    "_id": "68570c717b8c2e933ff779dc",
+    "username": "scaszc",
+    "email": "csazcasz@bdrgvre",
+    "password": "$2a$10$HwH..c8fa6DEB5.ejxHr5OQFHahPzkh5aKZizmfi4kZ9bydxeGrNK",
+    "grade": "12th",
+    "interests": [
+      "sca"
+    ],
+    "createdAt": "2025-06-21T19:48:01.895Z",
+    "__v": 0
+  },
+  {
+    "_id": "68598fcb369cd36740345b35",
+    "username": "swappy",
+    "email": "swapnil@123",
+    "password": "$2a$10$1/9NMVa6RPiLXvL3btEYs.ht78Hx/Pi084ZevDkGsPBW6.LltYS7G",
+    "grade": "12th",
+    "interests": [],
+    "role": "student",
+    "createdAt": "2025-06-23T17:32:59.375Z",
+    "__v": 0
+  }
+]

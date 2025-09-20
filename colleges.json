@@ -1,0 +1,766 @@
+[
+  {
+    "mhtcetCutoffs": {
+      "computer": 99.5,
+      "mechanical": 98.2,
+      "electrical": 97.8,
+      "civil": 96.5,
+      "it": 98.9,
+      "ai": 99.2,
+      "dataScience": 99
+    },
+    "fees": {
+      "government": "₹1.5-2 LPA",
+      "private": "N/A",
+      "nri": "N/A"
+    },
+    "placement": {
+      "averagePackage": "₹8.5 LPA",
+      "highestPackage": "₹45 LPA",
+      "placementPercentage": "85%",
+      "topRecruiters": [
+        "Google",
+        "Microsoft",
+        "Amazon",
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "L&T"
+      ]
+    },
+    "_id": "6857161501ee1b6fbc2f7fcc",
+    "name": "Veermata Jijabai Technological Institute (VJTI)",
+    "location": "Mumbai",
+    "region": "Mumbai",
+    "type": "Government",
+    "nirfRank": 151,
+    "established": 1887,
+    "website": "https://vjti.ac.in",
+    "contact": "+91-22-24198151",
+    "address": "H R Mahajani Marg, Matunga, Mumbai, Maharashtra 400019",
+    "facilities": [
+      "Modern Laboratories",
+      "Library",
+      "Sports Complex",
+      "Hostel",
+      "Cafeteria",
+      "WiFi Campus",
+      "Computer Center"
+    ],
+    "specializations": [
+      "Computer Engineering",
+      "Mechanical Engineering",
+      "Electrical Engineering",
+      "Civil Engineering",
+      "Information Technology",
+      "Textile Technology"
+    ],
+    "admissionProcess": [
+      "MHT-CET Score",
+      "Centralized Admission Process (CAP)",
+      "Document Verification",
+      "Seat Allotment"
+    ],
+    "documents": [
+      "MHT-CET Score Card",
+      "10th and 12th Mark Sheets",
+      "Domicile Certificate",
+      "Caste Certificate (if applicable)",
+      "Income Certificate (if applicable)",
+      "Passport Size Photographs"
+    ],
+    "importantDates": [
+      "MHT-CET Registration: January 2024",
+      "MHT-CET Exam: April 2024",
+      "CAP Registration: June 2024",
+      "Document Verification: July 2024",
+      "Seat Allotment: July-August 2024"
+    ],
+    "__v": 0
+  },
+  {
+    "mhtcetCutoffs": {
+      "computer": 99.8,
+      "mechanical": 98.5,
+      "electrical": 98,
+      "civil": 97,
+      "it": 99.5,
+      "ai": 99.7,
+      "dataScience": 99.3
+    },
+    "fees": {
+      "government": "₹1.2-1.8 LPA",
+      "private": "N/A",
+      "nri": "N/A"
+    },
+    "placement": {
+      "averagePackage": "₹9.2 LPA",
+      "highestPackage": "₹52 LPA",
+      "placementPercentage": "90%",
+      "topRecruiters": [
+        "Google",
+        "Microsoft",
+        "Amazon",
+        "Adobe",
+        "Oracle",
+        "Intel",
+        "Qualcomm"
+      ]
+    },
+    "_id": "6857161501ee1b6fbc2f7fcd",
+    "name": "College of Engineering, Pune (COEP)",
+    "location": "Pune",
+    "region": "Pune",
+    "type": "Government",
+    "nirfRank": 89,
+    "established": 1854,
+    "website": "https://www.coep.org.in",
+    "contact": "+91-20-25507000",
+    "address": "Wellesely Road, Shivajinagar, Pune, Maharashtra 411005",
+    "facilities": [
+      "State-of-the-art Labs",
+      "Central Library",
+      "Sports Ground",
+      "Hostels",
+      "Auditorium",
+      "Innovation Center",
+      "Incubation Center"
+    ],
+    "specializations": [
+      "Computer Engineering",
+      "Mechanical Engineering",
+      "Electrical Engineering",
+      "Civil Engineering",
+      "E&TC",
+      "Metallurgy",
+      "Production"
+    ],
+    "admissionProcess": [
+      "MHT-CET Score",
+      "CAP Rounds",
+      "Document Verification",
+      "Seat Confirmation"
+    ],
+    "documents": [
+      "MHT-CET Score Card",
+      "Academic Certificates",
+      "Domicile Certificate",
+      "Category Certificate",
+      "Income Certificate",
+      "Photo ID Proof"
+    ],
+    "importantDates": [
+      "MHT-CET Application: January 2024",
+      "MHT-CET Exam: April 2024",
+      "Result Declaration: June 2024",
+      "CAP Registration: June 2024",
+      "Seat Allotment: July 2024"
+    ],
+    "__v": 0
+  },
+  {
+    "mhtcetCutoffs": {
+      "computer": 99.3,
+      "mechanical": 0,
+      "electrical": 0,
+      "civil": 0,
+      "it": 99,
+      "ai": 99.6,
+      "dataScience": 99.4
+    },
+    "fees": {
+      "government": "₹2.5-3 LPA",
+      "private": "₹4-5 LPA",
+      "nri": "₹8-10 LPA"
+    },
+    "placement": {
+      "averagePackage": "₹7.8 LPA",
+      "highestPackage": "₹38 LPA",
+      "placementPercentage": "88%",
+      "topRecruiters": [
+        "Amazon",
+        "Microsoft",
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "Accenture",
+        "Cognizant"
+      ]
+    },
+    "_id": "6857161501ee1b6fbc2f7fce",
+    "name": "Sardar Patel Institute of Technology (SPIT)",
+    "location": "Mumbai",
+    "region": "Mumbai",
+    "type": "Autonomous",
+    "nirfRank": 201,
+    "established": 1962,
+    "website": "https://www.spit.ac.in",
+    "contact": "+91-22-26707440",
+    "address": "Munshi Nagar, Andheri (West), Mumbai, Maharashtra 400058",
+    "facilities": [
+      "Advanced Labs",
+      "Digital Library",
+      "Sports Complex",
+      "Hostel",
+      "Cafeteria",
+      "WiFi",
+      "Innovation Hub"
+    ],
+    "specializations": [
+      "Computer Engineering",
+      "Information Technology",
+      "Electronics & Telecommunication",
+      "Artificial Intelligence & Data Science"
+    ],
+    "admissionProcess": [
+      "MHT-CET Score",
+      "CAP Rounds",
+      "Document Submission",
+      "Fee Payment"
+    ],
+    "documents": [
+      "MHT-CET Score Card",
+      "Academic Records",
+      "Domicile Certificate",
+      "Category Certificate",
+      "Income Certificate",
+      "Address Proof"
+    ],
+    "importantDates": [
+      "MHT-CET Registration: January 2024",
+      "MHT-CET Exam: April 2024",
+      "CAP Registration: June 2024",
+      "Document Verification: July 2024",
+      "Admission: August 2024"
+    ],
+    "__v": 0
+  },
+  {
+    "mhtcetCutoffs": {
+      "computer": 98.8,
+      "mechanical": 0,
+      "electrical": 0,
+      "civil": 0,
+      "it": 98.2,
+      "ai": 99.1,
+      "dataScience": 98.9
+    },
+    "fees": {
+      "government": "₹3-4 LPA",
+      "private": "₹5-6 LPA",
+      "nri": "₹10-12 LPA"
+    },
+    "placement": {
+      "averagePackage": "₹6.5 LPA",
+      "highestPackage": "₹32 LPA",
+      "placementPercentage": "85%",
+      "topRecruiters": [
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "Accenture",
+        "Cognizant",
+        "Tech Mahindra",
+        "Capgemini"
+      ]
+    },
+    "_id": "6857161501ee1b6fbc2f7fcf",
+    "name": "Pune Institute of Computer Technology (PICT)",
+    "location": "Pune",
+    "region": "Pune",
+    "type": "Private",
+    "nirfRank": 251,
+    "established": 1983,
+    "website": "https://pict.edu",
+    "contact": "+91-20-24371101",
+    "address": "Survey No. 27, Near Trimurti Chowk, Dhankawadi, Pune, Maharashtra 411043",
+    "facilities": [
+      "Computer Labs",
+      "Library",
+      "Sports Ground",
+      "Hostel",
+      "Cafeteria",
+      "WiFi",
+      "Placement Cell"
+    ],
+    "specializations": [
+      "Computer Engineering",
+      "Information Technology",
+      "E&TC",
+      "Artificial Intelligence & Data Science"
+    ],
+    "admissionProcess": [
+      "MHT-CET Score",
+      "CAP Rounds",
+      "Document Verification",
+      "Seat Allotment"
+    ],
+    "documents": [
+      "MHT-CET Score Card",
+      "Academic Certificates",
+      "Domicile Certificate",
+      "Category Certificate",
+      "Income Certificate",
+      "Passport Photos"
+    ],
+    "importantDates": [
+      "MHT-CET Application: January 2024",
+      "MHT-CET Exam: April 2024",
+      "CAP Registration: June 2024",
+      "Document Verification: July 2024",
+      "Admission: August 2024"
+    ],
+    "__v": 0
+  },
+  {
+    "mhtcetCutoffs": {
+      "computer": 98.5,
+      "mechanical": 96.8,
+      "electrical": 97.2,
+      "civil": 95.5,
+      "it": 98,
+      "ai": 98.8,
+      "dataScience": 98.3
+    },
+    "fees": {
+      "government": "₹3.5-4.5 LPA",
+      "private": "₹6-7 LPA",
+      "nri": "₹12-15 LPA"
+    },
+    "placement": {
+      "averagePackage": "₹6.2 LPA",
+      "highestPackage": "₹28 LPA",
+      "placementPercentage": "82%",
+      "topRecruiters": [
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "Accenture",
+        "Cognizant",
+        "Tech Mahindra",
+        "L&T"
+      ]
+    },
+    "_id": "6857161501ee1b6fbc2f7fd0",
+    "name": "KJ Somaiya College of Engineering",
+    "location": "Mumbai",
+    "region": "Mumbai",
+    "type": "Private",
+    "nirfRank": 301,
+    "established": 1991,
+    "website": "https://kjsce.somaiya.edu",
+    "contact": "+91-22-66449191",
+    "address": "Vidyanagar, Vidyavihar, Mumbai, Maharashtra 400077",
+    "facilities": [
+      "Modern Labs",
+      "Library",
+      "Sports Complex",
+      "Hostel",
+      "Cafeteria",
+      "WiFi",
+      "Innovation Center"
+    ],
+    "specializations": [
+      "Computer Engineering",
+      "Mechanical Engineering",
+      "Electrical Engineering",
+      "Civil Engineering",
+      "Information Technology"
+    ],
+    "admissionProcess": [
+      "MHT-CET Score",
+      "CAP Rounds",
+      "Document Submission",
+      "Fee Payment"
+    ],
+    "documents": [
+      "MHT-CET Score Card",
+      "Academic Records",
+      "Domicile Certificate",
+      "Category Certificate",
+      "Income Certificate",
+      "Address Proof"
+    ],
+    "importantDates": [
+      "MHT-CET Registration: January 2024",
+      "MHT-CET Exam: April 2024",
+      "CAP Registration: June 2024",
+      "Document Verification: July 2024",
+      "Admission: August 2024"
+    ],
+    "__v": 0
+  },
+  {
+    "mhtcetCutoffs": {
+      "computer": 98.2,
+      "mechanical": 96.5,
+      "electrical": 96.8,
+      "civil": 95,
+      "it": 97.8,
+      "ai": 98.5,
+      "dataScience": 98
+    },
+    "fees": {
+      "government": "₹3-4 LPA",
+      "private": "₹5-6 LPA",
+      "nri": "₹10-12 LPA"
+    },
+    "placement": {
+      "averagePackage": "₹5.8 LPA",
+      "highestPackage": "₹25 LPA",
+      "placementPercentage": "80%",
+      "topRecruiters": [
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "Accenture",
+        "Cognizant",
+        "Tech Mahindra",
+        "Capgemini"
+      ]
+    },
+    "_id": "6857161501ee1b6fbc2f7fd1",
+    "name": "Vishwakarma Institute of Technology (VIT)",
+    "location": "Pune",
+    "region": "Pune",
+    "type": "Private",
+    "nirfRank": 351,
+    "established": 1983,
+    "website": "https://vit.edu",
+    "contact": "+91-20-24201101",
+    "address": "666, Upper Indira Nagar, Bibwewadi, Pune, Maharashtra 411037",
+    "facilities": [
+      "Advanced Labs",
+      "Library",
+      "Sports Ground",
+      "Hostel",
+      "Cafeteria",
+      "WiFi",
+      "Placement Cell"
+    ],
+    "specializations": [
+      "Computer Engineering",
+      "Mechanical Engineering",
+      "Electrical Engineering",
+      "Civil Engineering",
+      "E&TC",
+      "Information Technology"
+    ],
+    "admissionProcess": [
+      "MHT-CET Score",
+      "CAP Rounds",
+      "Document Verification",
+      "Seat Allotment"
+    ],
+    "documents": [
+      "MHT-CET Score Card",
+      "Academic Certificates",
+      "Domicile Certificate",
+      "Category Certificate",
+      "Income Certificate",
+      "Passport Photos"
+    ],
+    "importantDates": [
+      "MHT-CET Application: January 2024",
+      "MHT-CET Exam: April 2024",
+      "CAP Registration: June 2024",
+      "Document Verification: July 2024",
+      "Admission: August 2024"
+    ],
+    "__v": 0
+  },
+  {
+    "mhtcetCutoffs": {
+      "computer": 97.8,
+      "mechanical": 0,
+      "electrical": 0,
+      "civil": 0,
+      "it": 97.2,
+      "ai": 98,
+      "dataScience": 97.5
+    },
+    "fees": {
+      "government": "₹3.5-4.5 LPA",
+      "private": "₹6-7 LPA",
+      "nri": "₹12-15 LPA"
+    },
+    "placement": {
+      "averagePackage": "₹5.5 LPA",
+      "highestPackage": "₹22 LPA",
+      "placementPercentage": "78%",
+      "topRecruiters": [
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "Accenture",
+        "Cognizant",
+        "Tech Mahindra",
+        "Capgemini"
+      ]
+    },
+    "_id": "6857161501ee1b6fbc2f7fd2",
+    "name": "Thadomal Shahani Engineering College (TSEC)",
+    "location": "Mumbai",
+    "region": "Mumbai",
+    "type": "Private",
+    "nirfRank": 401,
+    "established": 1983,
+    "website": "https://tsec.edu",
+    "contact": "+91-22-26487291",
+    "address": "Gulmohar Cross Road No. 1, Juhu Scheme, Andheri (West), Mumbai, Maharashtra 400049",
+    "facilities": [
+      "Computer Labs",
+      "Library",
+      "Sports Ground",
+      "Hostel",
+      "Cafeteria",
+      "WiFi",
+      "Innovation Hub"
+    ],
+    "specializations": [
+      "Computer Engineering",
+      "Information Technology",
+      "E&TC",
+      "Chemical Engineering",
+      "Biotechnology"
+    ],
+    "admissionProcess": [
+      "MHT-CET Score",
+      "CAP Rounds",
+      "Document Submission",
+      "Fee Payment"
+    ],
+    "documents": [
+      "MHT-CET Score Card",
+      "Academic Records",
+      "Domicile Certificate",
+      "Category Certificate",
+      "Income Certificate",
+      "Address Proof"
+    ],
+    "importantDates": [
+      "MHT-CET Registration: January 2024",
+      "MHT-CET Exam: April 2024",
+      "CAP Registration: June 2024",
+      "Document Verification: July 2024",
+      "Admission: August 2024"
+    ],
+    "__v": 0
+  },
+  {
+    "mhtcetCutoffs": {
+      "computer": 97.2,
+      "mechanical": 95.8,
+      "electrical": 96,
+      "civil": 94.5,
+      "it": 96.8,
+      "ai": 97.5,
+      "dataScience": 97
+    },
+    "fees": {
+      "government": "₹3-4 LPA",
+      "private": "₹5-6 LPA",
+      "nri": "₹10-12 LPA"
+    },
+    "placement": {
+      "averagePackage": "₹5.2 LPA",
+      "highestPackage": "₹20 LPA",
+      "placementPercentage": "75%",
+      "topRecruiters": [
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "Accenture",
+        "Cognizant",
+        "Tech Mahindra",
+        "Capgemini"
+      ]
+    },
+    "_id": "6857161501ee1b6fbc2f7fd3",
+    "name": "D.Y. Patil College of Engineering",
+    "location": "Pune",
+    "region": "Pune",
+    "type": "Private",
+    "nirfRank": 451,
+    "established": 1984,
+    "website": "https://dypcoeakurdi.ac.in",
+    "contact": "+91-20-27642201",
+    "address": "Akurdi, Pune, Maharashtra 411044",
+    "facilities": [
+      "Modern Labs",
+      "Library",
+      "Sports Complex",
+      "Hostel",
+      "Cafeteria",
+      "WiFi",
+      "Placement Cell"
+    ],
+    "specializations": [
+      "Computer Engineering",
+      "Mechanical Engineering",
+      "Electrical Engineering",
+      "Civil Engineering",
+      "E&TC",
+      "Information Technology"
+    ],
+    "admissionProcess": [
+      "MHT-CET Score",
+      "CAP Rounds",
+      "Document Verification",
+      "Seat Allotment"
+    ],
+    "documents": [
+      "MHT-CET Score Card",
+      "Academic Certificates",
+      "Domicile Certificate",
+      "Category Certificate",
+      "Income Certificate",
+      "Passport Photos"
+    ],
+    "importantDates": [
+      "MHT-CET Application: January 2024",
+      "MHT-CET Exam: April 2024",
+      "CAP Registration: June 2024",
+      "Document Verification: July 2024",
+      "Admission: August 2024"
+    ],
+    "__v": 0
+  },
+  {
+    "mhtcetCutoffs": {
+      "computer": 95,
+      "mechanical": 85,
+      "electrical": 80,
+      "civil": 0,
+      "it": 90,
+      "ai": 0,
+      "dataScience": 0
+    },
+    "fees": {
+      "government": "₹1,20,000",
+      "private": "₹1,50,000",
+      "nri": "₹2,50,000"
+    },
+    "placement": {
+      "averagePackage": "₹4.5 LPA",
+      "highestPackage": "₹12 LPA",
+      "placementPercentage": "85%",
+      "topRecruiters": [
+        "TCS",
+        "Infosys",
+        "L&T",
+        "Capgemini"
+      ]
+    },
+    "_id": "68599dfccf52cb9084c67b89",
+    "name": "Fr. Conceicao Rodrigues Institute of Technology",
+    "location": "Vashi",
+    "region": "Navi Mumbai",
+    "type": "Private",
+    "nirfRank": 201,
+    "established": 1994,
+    "website": "https://fcrit.ac.in",
+    "contact": "022-27771000",
+    "address": "Sector 9A, Vashi, Navi Mumbai, Maharashtra 400703",
+    "facilities": [
+      "Library",
+      "Hostel",
+      "Sports",
+      "Labs",
+      "Cafeteria"
+    ],
+    "specializations": [
+      "Computer Engineering",
+      "Mechanical Engineering",
+      "Electronics Engineering",
+      "Electrical Engineering"
+    ],
+    "admissionProcess": [
+      "MHT-CET Entrance Exam",
+      "Counseling",
+      "Document Verification"
+    ],
+    "documents": [
+      "10th Marksheet",
+      "12th Marksheet",
+      "CET Scorecard",
+      "Aadhar Card"
+    ],
+    "importantDates": [
+      "Application: May",
+      "Exam: June",
+      "Counseling: July"
+    ],
+    "image": "",
+    "__v": 0
+  },
+  {
+    "mhtcetCutoffs": {
+      "computer": 92,
+      "mechanical": 80,
+      "electrical": 75,
+      "civil": 70,
+      "it": 88,
+      "ai": 0,
+      "dataScience": 0
+    },
+    "fees": {
+      "government": "₹1,10,000",
+      "private": "₹1,40,000",
+      "nri": "₹2,30,000"
+    },
+    "placement": {
+      "averagePackage": "₹4 LPA",
+      "highestPackage": "₹10 LPA",
+      "placementPercentage": "80%",
+      "topRecruiters": [
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "L&T"
+      ]
+    },
+    "_id": "68599dfccf52cb9084c67b8a",
+    "name": "Lokmanya Tilak College of Engineering",
+    "location": "Kopar Khairane",
+    "region": "Navi Mumbai",
+    "type": "Private",
+    "nirfRank": 251,
+    "established": 1994,
+    "website": "https://ltce.in",
+    "contact": "022-27541005",
+    "address": "Sector 4, Kopar Khairane, Navi Mumbai, Maharashtra 400709",
+    "facilities": [
+      "Library",
+      "Hostel",
+      "Sports",
+      "Labs",
+      "Cafeteria"
+    ],
+    "specializations": [
+      "Computer Engineering",
+      "Mechanical Engineering",
+      "Electronics Engineering",
+      "Civil Engineering",
+      "IT"
+    ],
+    "admissionProcess": [
+      "MHT-CET Entrance Exam",
+      "Counseling",
+      "Document Verification"
+    ],
+    "documents": [
+      "10th Marksheet",
+      "12th Marksheet",
+      "CET Scorecard",
+      "Aadhar Card"
+    ],
+    "importantDates": [
+      "Application: May",
+      "Exam: June",
+      "Counseling: July"
+    ],
+    "image": "",
+    "__v": 0
+  }
+]
